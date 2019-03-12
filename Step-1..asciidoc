@@ -1,10 +1,10 @@
 Create a folder structure in this way:
 
-. ----data 
-. -
-. ----db
-. -
-. ----outcomes
+* ----data 
+* -
+* ----db
+* -
+* ----outcomes
 
 * data: the folder where you save the input files
 * db: the folder where you will add the taxonomic databases to classify the amplicon sequence variants (ASVs)
