@@ -1,10 +1,13 @@
 Welcome to the DADA2-pipeline wiki
 
-This is a semi-automatic pipeline to generate ASV from FASTQC files and a production data csv formated file. The aim of this R script codes were to know:
+This is a semi-automatic pipeline to generate ASV from FASTQC files and a production data CSV formatted file. The aim of this R script codes was to know:
 
 * What is in the rumen?
 * How do two feed efficiency cohorts are different?
 * How are microbes affecting the feed efficiency?
+
+This Wiki informs about five main steps to run this code. Be careful when you modify the R scripts.
+
 
 
 
