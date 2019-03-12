@@ -9,6 +9,7 @@
 * phyloseq
 * microbiomeSeq
 * rBLAST
+*ips
 
 # Install R packages via CRAN
 
@@ -27,4 +28,6 @@
 * taxize
 * rentrez
 * matrixStats
-
+* DECIPHER
+* phangorn
+*
